@@ -1,0 +1,96 @@
+==============================================================================
+[HR -> Employee]  Subject: [Onboarding] Welcome to Wayne Corp - Let's get you onboarded!
+------------------------------------------------------------------------------
+Hi Riya,
+
+Welcome aboard, and congratulations on joining Wayne Corp!
+
+To kick off your onboarding, please reply to this email with the following details:
+
+  - Full Name
+  - Highest Qualification
+  - Date of Birth (DD-MM-YYYY)
+  - Current Location / City
+
+You're welcome to reply with all details in one message (one per line), and feel free to ask any questions you have about joining formalities, documents required, or anything else in the same email - I'm happy to help.
+
+Best regards,
+HR Onboarding Team
+Wayne Corp
+==============================================================================
+
+==============================================================================
+[Employee -> HR]  Subject: Re: [Onboarding] Welcome to Wayne Corp - Let's get you onboarded!
+------------------------------------------------------------------------------
+Hi,
+
+Name: Riya Sharma
+Qualification: B.Tech in Computer Science
+
+Also, what documents should I carry on my joining day?
+
+Thanks,
+Riya
+==============================================================================
+
+==============================================================================
+[HR -> Employee]  Subject: Re: [Onboarding] Welcome to Wayne Corp - Let's get you onboarded!
+------------------------------------------------------------------------------
+Hi Riya Sharma,
+
+Thanks, here's what we have so far:
+  - Full Name: Riya Sharma
+  - Highest Qualification: B.Tech in Computer Science
+
+Regarding your question:
+Please carry the following documents on your joining day:
+  1. Government-issued photo ID (Aadhaar / Passport / Voter ID)
+  2. PAN Card
+  3. Highest qualification degree certificate and mark sheets
+  4. Previous employer's relieving & experience letter (if applicable)
+  5. Last 3 months' salary slips (if applicable)
+  6. Passport-size photographs (4 copies)
+  7. Bank account proof (cancelled cheque / passbook front page)
+
+We're still missing the following, could you please share these?
+  - Date of Birth (DD-MM-YYYY)
+  - Current Location / City
+
+Best regards,
+HR Onboarding Team
+Wayne Corp
+==============================================================================
+
+==============================================================================
+[Employee -> HR]  Subject: Re: [Onboarding] Welcome to Wayne Corp - Let's get you onboarded!
+------------------------------------------------------------------------------
+Hi,
+
+Sure, here are the rest:
+DOB: 15-08-1998
+Location: Pune
+
+Thanks!
+==============================================================================
+
+==============================================================================
+[HR -> Employee]  Subject: Re: [Onboarding] Welcome to Wayne Corp - Let's get you onboarded!
+------------------------------------------------------------------------------
+Hi Riya Sharma,
+
+Thank you! We've received all the required details and your onboarding information is now complete:
+  - Full Name: Riya Sharma
+  - Highest Qualification: B.Tech in Computer Science
+  - Date of Birth (DD-MM-YYYY): 15-08-1998
+  - Current Location / City: Pune
+
+Our HR team will be in touch shortly with your joining kit, documentation checklist, and induction schedule. Welcome once again to Wayne Corp — we're excited to have you on board!
+
+Best regards,
+HR Onboarding Team
+Wayne Corp
+==============================================================================
+
+FINAL STATE:
+  Status : COMPLETE
+  Fields : {'name': 'Riya Sharma', 'qualification': 'B.Tech in Computer Science', 'date_of_birth': '15-08-1998', 'location': 'Pune'}
